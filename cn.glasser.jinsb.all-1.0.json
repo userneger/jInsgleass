@@ -8,7 +8,7 @@
  "prefs": [
   {
    "key": "blur",
-   "title": "[材质] 背景模糊 %（100 = 系统原样，越低越糊）",
+   "title": "[材质] 背景模糊程度 %（100 = 系统原样；越低越清晰，0 = 不模糊）",
    "kind": "slider",
    "default": 100,
    "min": 0,
@@ -17,7 +17,7 @@
   },
   {
    "key": "transparency",
-   "title": "[材质] 透明度 %（100 = 系统原样，越小越透）",
+   "title": "[材质] 透明度 %（100 = 系统原样；越小越不透明、越实，0 = 最实）",
    "kind": "slider",
    "default": 100,
    "min": 0,
@@ -26,7 +26,7 @@
   },
   {
    "key": "dimming",
-   "title": "[材质] 压暗（0 = 系统原样）",
+   "title": "[材质] 压暗程度（0 = 系统原样，越大越暗）",
    "kind": "slider",
    "default": 0,
    "min": 0,
@@ -71,7 +71,7 @@
   },
   {
    "kind": "note",
-   "title": "[材质] 对应 Glasser 的 Liquid Glass 配方调节：blur/透明度/压暗/隐藏 Dock 背景。改完约 1 秒生效，不用 respring；100/100/0 就是 Apple 原样。"
+   "title": "[材质] 对应 Glasser 的 Liquid Glass 配方调节：blur/透明度/压暗/隐藏 Dock 背景。改完约 1 秒生效，不用 respring；100/100/0 就是 Apple 原样。方向：模糊/透明度越小越「实」（模糊 0 = 不模糊、透明度 0 = 完全不透明），压暗越大越暗。"
   },
   {
    "key": "cylinderOn",
@@ -81,7 +81,7 @@
   },
   {
    "key": "rotation",
-   "title": "[圆柱] 弯曲角度（30–180，90 = 原版 0.24 rad 曲线）",
+   "title": "[圆柱] 弯曲角度（30–180，90 = 原版 0.24 rad 曲线，越大越弯）",
    "kind": "slider",
    "default": 90,
    "min": 30,
@@ -102,7 +102,7 @@
   },
   {
    "key": "lift",
-   "title": "[弹跳] 弹跳高度（5–24，17 = 原版 2.4pt）",
+   "title": "[弹跳] 弹跳高度（5–24，17 = 原版 2.4pt，越大跳得越高）",
    "kind": "slider",
    "default": 17,
    "min": 5,
@@ -117,7 +117,7 @@
   },
   {
    "key": "flakes",
-   "title": "[飘雪] 雪花密度（10–200）",
+   "title": "[飘雪] 雪花密度（10–200，越大越密）",
    "kind": "slider",
    "default": 85,
    "min": 10,
@@ -126,7 +126,7 @@
   },
   {
    "key": "speed",
-   "title": "[飘雪] 下落速度（0.25–3）",
+   "title": "[飘雪] 下落速度（0.25–3，越大越快）",
    "kind": "slider",
    "default": 1,
    "min": 0.25,
@@ -165,7 +165,7 @@
   },
   {
    "key": "magnitude",
-   "title": "[重力] 重力强度（0.05–3）",
+   "title": "[重力] 重力强度（0.05–3，越大越强）",
    "kind": "slider",
    "default": 1.0,
    "min": 0.05,
@@ -174,7 +174,7 @@
   },
   {
    "key": "bounce",
-   "title": "[重力] 弹性",
+   "title": "[重力] 弹性（越大弹得越猛）",
    "kind": "slider",
    "default": 0.25,
    "min": 0.0,
@@ -183,7 +183,7 @@
   },
   {
    "key": "friction",
-   "title": "[重力] 摩擦",
+   "title": "[重力] 摩擦（越大越容易停下）",
    "kind": "slider",
    "default": 0.1,
    "min": 0.0,
@@ -192,7 +192,7 @@
   },
   {
    "key": "resistance",
-   "title": "[重力] 空气阻力",
+   "title": "[重力] 空气阻力（越大滑动越慢）",
    "kind": "slider",
    "default": 0.0,
    "min": 0.0,
@@ -201,7 +201,7 @@
   },
   {
    "key": "angularResistance",
-   "title": "[重力] 旋转阻力",
+   "title": "[重力] 旋转阻力（越大旋转停得越快）",
    "kind": "slider",
    "default": 0.0,
    "min": 0.0,
