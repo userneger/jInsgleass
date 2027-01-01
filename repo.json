@@ -1,0 +1,16 @@
+{
+ "name": "Glasser 全套 for jinsb",
+ "description": "Mr-P0tat00/Glasser → jinsb：一个插件包含 材质调节 + Cylinder + IconBounce + Snow + Gravity Lite。",
+ "packages": [
+  {
+   "id": "cn.glasser.jinsb.all",
+   "name": "Glasser 全套（材质 + 圆柱 + 弹跳 + 飘雪 + 重力）",
+   "version": "1.0",
+   "author": "Mr-P0tat00（Glasser）· jinsb 合并移植",
+   "description": "把 Mr-P0tat00/Glasser 里 jinsb 能等价实现的功能合成一个插件：\n① Liquid Glass 材质调节（Dock/控制中心/文件夹/App 资源库/搜索框的模糊、透明度、压暗、隐藏 Dock 背景）\n② Cylinder 图标圆柱弯曲（tweaks/Cylinder + lara_cylinder）\n③ IconBounce 图标弹跳（tweaks/IconBounce + lara_icon_bounce）\n④ Snow 飘雪（tweaks/Snow + lara_snow，原版雪花精灵）\n⑤ Gravity Lite 重力（Glasser TweakLoader lara.gravity，作者 Mr-P0tat00）。\n材质类默认值即系统原样，②③④⑤ 各有独立开关、默认关；总开关关掉全部撤销。\n未包含：内核读写/RemoteCall、写系统 plist 的 System Tweaks/Flag Flipper、SnowBoard 主题覆盖、IconShapes/Home Layout Extras（jinsb 做不到或已有同类插件）。",
+   "section": "外观",
+   "file": "packages/cn.glasser.jinsb.all-1.0.json",
+   "sha256": "77a52c61434f08f923b49bc497d82fd77a21043efeeb5b6471ff7f282496f382"
+  }
+ ]
+}
